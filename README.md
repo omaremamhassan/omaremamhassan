@@ -2,15 +2,17 @@
 
 **Full-stack developer in Cairo.** I build products, not demos.
 
-Final-year CS student, graduating 2027. Right now I'm spending 8 months doing one thing properly: shipping a real product that real people use, and writing down what breaks along the way.
+Final-year computer science student at GIU, graduating 2027. Right now I'm doing one thing properly for 8 months: shipping a real product that real people use, and writing down what breaks along the way.
 
 ---
 
-### 🔨 What I'm building
+### 🔨 Building right now
 
-**[TODO: product name]** — [TODO: one sentence. Who it's for, and what it does for them.]
+**Mestahq** — invoicing for Egyptian freelancers that chases late payments for them.
 
-`React` `Next.js` `TypeScript` `PostgreSQL` — [TODO: live URL, or delete this bit until it exists]
+Freelancers here send invoices over WhatsApp, get paid 60 days late, and chasing the client is awkward. Mestahq sends the invoice, takes the payment, and does the chasing — day 3, day 7, day 14 — so nobody has to be the person who asks twice.
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` · in progress
 
 ---
 
@@ -20,7 +22,7 @@ Final-year CS student, graduating 2027. Right now I'm spending 8 months doing on
 **Backend** — Node.js · Express · PostgreSQL · Prisma · REST
 **Tooling** — Git · GitHub Actions · Vitest · Vercel
 
-I'd rather be honest than long: I'm solid on [TODO: e.g. React and REST APIs], and I'm currently getting properly good at [TODO: e.g. databases and system design].
+I'd rather be honest than long: I'm solid on React and REST APIs, and I'm currently getting properly good at databases, payments and system design.
 
 ---
 
@@ -28,15 +30,14 @@ I'd rather be honest than long: I'm solid on [TODO: e.g. React and REST APIs], a
 
 | Project | What it does | Stack |
 |---|---|---|
-| [TODO name](link) | [TODO one line] | [TODO] |
-| [TODO name](link) | [TODO one line] | [TODO] |
-| [TODO name](link) | [TODO one line] | [TODO] |
+| **Mestahq** | Invoicing + payment chasing for Egyptian freelancers | Next.js · TypeScript · PostgreSQL |
+| University projects | Three are being cleaned up and documented this week — links land here | — |
 
 ---
 
 ### 📫 Find me
 
-[TODO: portfolio link] · [TODO: LinkedIn link] · [Email](mailto:omar.emamhassan@student.giu-uni.de)
+[GitHub](https://github.com/omaremam8) · [Email](mailto:omar.emamhassan@student.giu-uni.de)
 
 ---
 
